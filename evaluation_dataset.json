@@ -1,0 +1,98 @@
+[
+  {
+    "id": "q1",
+    "question": "What is the real remedy according to Dr. Ambedkar?",
+    "expected_keywords": ["destroy", "belief", "sanctity", "shastras"],
+    "ground_truth": "The real remedy is to destroy the belief in the sanctity of the shastras.",
+    "question_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q2",
+    "question": "What is the real problem according to the text?",
+    "expected_keywords": ["overthrowing", "authority", "shastras", "problem"],
+    "ground_truth": "It is a problem of overthrowing the authority of the shastras.",
+    "question_type": "conceptual",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q3",
+    "question": "How is social reform compared to gardening?",
+    "expected_keywords": ["gardener", "pruning", "leaves", "branches", "roots"],
+    "ground_truth": "The work of social reform is like the work of a gardener who is constantly pruning the leaves and branches of a tree without ever attacking the roots.",
+    "question_type": "comparison",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q4",
+    "question": "What choice must people make according to the speech?",
+    "expected_keywords": ["stop", "practice", "caste", "believing", "shastras", "cannot have both"],
+    "ground_truth": "Either you must stop the practice of caste or you must stop believing in the shastras. You cannot have both.",
+    "question_type": "choice",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q5",
+    "question": "Why can't people get rid of caste, according to the text?",
+    "expected_keywords": ["sanctity", "shastras", "never", "get rid", "caste"],
+    "ground_truth": "So long as people believe in the sanctity of the shastras, they will never be able to get rid of caste.",
+    "question_type": "causation",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q6",
+    "question": "What does the text identify as the real enemy?",
+    "expected_keywords": ["real enemy", "belief", "shastras"],
+    "ground_truth": "The real enemy is the belief in the shastras.",
+    "question_type": "definition",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q7",
+    "question": "What must happen to the shastras for caste to be abolished?",
+    "expected_keywords": ["destroy", "belief", "sanctity", "shastras"],
+    "ground_truth": "The belief in the sanctity of the shastras must be destroyed.",
+    "question_type": "implication",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q8",
+    "question": "What will NOT solve the caste problem according to the text?",
+    "expected_keywords": ["social reform", "pruning", "leaves", "branches", "not attacking roots"],
+    "ground_truth": "The work of social reform is like pruning the leaves and branches without attacking the roots, and will not solve the caste problem.",
+    "question_type": "negative",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q9",
+    "question": "What metaphor is used for social reform in the speech?",
+    "expected_keywords": ["gardener", "pruning", "leaves", "branches", "roots"],
+    "ground_truth": "Social reform is compared to a gardener pruning leaves and branches without attacking the roots.",
+    "question_type": "metaphor",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q10",
+    "question": "What authority must be overthrown to solve the caste problem?",
+    "expected_keywords": ["authority", "shastras", "overthrowing"],
+    "ground_truth": "The authority of the shastras must be overthrown.",
+    "question_type": "authority",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q11",
+    "question": "According to the text, what is the problem with only pruning the leaves and branches?",
+    "expected_keywords": ["pruning", "leaves", "branches", "not attacking roots", "problem"],
+    "ground_truth": "Pruning the leaves and branches without attacking the roots does not solve the real problem.",
+    "question_type": "conceptual",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q12",
+    "question": "What does Dr. Ambedkar say about the infallibility of the shastras?",
+    "expected_keywords": ["infallible", "shastras", "belief", "destroy"],
+    "ground_truth": "He says the belief in the infallibility of the shastras must be destroyed.",
+    "question_type": "factual",
+    "difficulty": "medium"
+  }
+]

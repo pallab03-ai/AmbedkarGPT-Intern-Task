@@ -1,0 +1,17 @@
+# requirements.txt
+# Stable dependencies for RAG-based Q&A system
+langchain==0.1.16
+chromadb==0.4.24
+sentence-transformers==2.6.1
+langchain-community==0.0.33
+ollama==0.1.4
+colorama==0.4.6
+python-dotenv==1.0.1
+matplotlib==3.8.4
+seaborn==0.13.2
+numpy>=1.24.0
+tqdm>=4.65.0
+
+# Optional / dev
+# pytest is optional for running tests locally; uncomment to include in installs
+# pytest>=7.0.0

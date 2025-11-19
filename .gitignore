@@ -1,0 +1,59 @@
+# .gitignore for AmbedkarGPT RAG Project
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# ChromaDB vector store
+chroma_db/
+
+# Evaluation outputs
+*.png
+evaluation_report.md
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Pytest cache
+.pytest_cache/
+
+# Egg and build
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Do NOT ignore these files
+!speech.txt
+!evaluation_dataset.json
+
+# Local artifacts (explicit)
+# runtime log
+ambedkar_gpt.log
+# generated charts
+semantic_similarity_scores.png
+keyword_overlap_pie.png
+response_time_hist.png
+# local reports (already covered by pattern but keep explicit)
+evaluation_report.md
+final_checklist.md
+TROUBLESHOOTING.md
+USAGE_EXAMPLES.md
